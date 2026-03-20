@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penki Supriya - Aspiring Software Developer</title>
+    <meta name="description" content="Portfolio of Penki Supriya, an aspiring Software Developer skilled in Java, DSA, and Web Development.">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode"> <!-- Default to dark mode for a premium feel, toggleable -->
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-text">PS.</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Dropdown -->
+        <div class="mobile-nav" id="mobile-nav">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#achievements" class="mobile-link">Achievements</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+            <div class="hero-content reveal-up">
+                <p class="greeting">Hello, I am</p>
+                <h1 class="name">Penki Supriya</h1>
+                <h2 class="subtitle">
+                    <span class="static-text">Aspiring </span>
+                    <span class="typing-text" id="typing-text"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-desc">Turning ideas into real-world applications | 5⭐ Java on HackerRank | CGPA 9.72</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container reveal-up">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>Hello! I'm <strong>Penki Supriya</strong>, a passionate and motivated Computer Science student with a strong academic background, maintaining a <strong>CGPA of 9.72</strong>.</p>
+                        <p>I specialize in <strong>Java</strong>, <strong>Data Structures</strong>, and <strong>Algorithms</strong>, which forms the core of my problem-solving abilities. Alongside my foundation in software logic, I have developed a keen interest in <strong>Web Development</strong>.</p>
+                        <p>My journey involves transforming ideas into functional, real-world projects. I am constantly learning, improving my analytical skills, and staying up-to-date with modern technologies to build scalable and user-friendly solutions.</p>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <i class="fa-solid fa-graduation-cap stat-icon"></i>
+                            <h3 class="stat-value">9.72</h3>
+                            <p class="stat-label">CGPA</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class="fa-solid fa-code stat-icon"></i>
+                            <h3 class="stat-value">5★</h3>
+                            <p class="stat-label">HackerRank Java</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container reveal-up">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <!-- Tech Skill Cards -->
+                    <div class="skill-card">
+                        <div class="skill-icon java"><i class="fa-brands fa-java"></i></div>
+                        <h3>Java</h3>
+                        <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon dsa"><i class="fa-solid fa-network-wired"></i></div>
+                        <h3>Data Structures</h3>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon algos"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Algorithms</h3>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon html"><i class="fa-brands fa-html5"></i></div>
+                        <h3>HTML5</h3>
+                        <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon css"><i class="fa-brands fa-css3-alt"></i></div>
+                        <h3>CSS3</h3>
+                        <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon js"><i class="fa-brands fa-square-js"></i></div>
+                        <h3>JavaScript</h3>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon firebase"><i class="fa-solid fa-fire"></i></div>
+                        <h3>Firebase</h3>
+                        <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container reveal-up">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <div class="project-card featured">
+                        <div class="featured-badge"><i class="fa-solid fa-star"></i> Featured</div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="fa-solid fa-chart-column project-icon"></i>
+                                <h3>Sorting Algorithm Visualizer</h3>
+                            </div>
+                            <div class="project-desc">
+                                <p><strong>Problem:</strong> Students struggle to understand sorting algorithms dynamically.</p>
+                                <p><strong>Solution:</strong> Built an interactive tool that visually demonstrates sorting steps in real-time.</p>
+                                <p><strong>Impact:</strong> Provides a clear conceptual understanding of algorithm logic and efficiency for beginners.</p>
+                            </div>
+                            <div class="tech-stack">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/SupriyaPenki/sorting-visualizer" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> View Code</a>
+                                <a href="https://supriyapenki.github.io/sorting-visualizer" target="_blank" class="btn btn-text">Live Demo <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="fa-solid fa-hospital project-icon"></i>
+                                <h3>MediQueue</h3>
+                            </div>
+                            <div class="project-desc">
+                                <p><strong>Problem:</strong> Patients often face long, unpredictable wait times at clinics.</p>
+                                <p><strong>Solution:</strong> Developed a smart queue system with real-time tracking and intelligent AI scheduling.</p>
+                                <p><strong>Impact:</strong> Reduces patient waiting frustration and optimizes overall clinic resource utilization.</p>
+                            </div>
+                            <div class="tech-stack">
+                                <span>JavaScript</span>
+                                <span>Firebase</span>
+                                <span>AI Scheduling</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/SupriyaPenki/mediqueue" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> View Code</a>
+                                <a href="https://supriyapenki.github.io/mediqueue" target="_blank" class="btn btn-text">Live Demo <i class="fa-solid fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-content">
+                            <div class="project-header">
+                                <i class="fa-solid fa-user-graduate project-icon"></i>
+                                <h3>Student Grade Management</h3>
+                            </div>
+                            <div class="project-desc">
+                                <p><strong>Problem:</strong> Manual grade tracking is error-prone and tedious for educators.</p>
+                                <p><strong>Solution:</strong> Created a Java console app automating multi-subject grade calculation and report generation.</p>
+                                <p><strong>Impact:</strong> Streamlines administrative tasks and provides immediate student performance insights.</p>
+                            </div>
+                            <div class="tech-stack">
+                                <span>Java Core</span>
+                                <span>OOP</span>
+                                <span>Data Structures</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/SupriyaPenki/student-grade-management" target="_blank" class="btn btn-outline"><i class="fa-brands fa-github"></i> View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Profiles -->
+        <section id="achievements" class="achievements section">
+            <div class="container reveal-up">
+                <div class="split-section">
+                    
+                    <!-- Achievements -->
+                    <div class="achievements-col">
+                        <h2 class="section-title left-align">Achievements</h2>
+                        <ul class="achievement-list">
+                            <li>
+                                <i class="fa-solid fa-star text-gold"></i>
+                                <div>
+                                    <strong>5-Star in Java</strong>
+                                    <span>HackerRank Platform</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-award text-purple"></i>
+                                <div>
+                                    <strong>Reliance Foundation Scholarship</strong>
+                                    <span>Merit-based Recipient</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-certificate text-blue"></i>
+                                <div>
+                                    <strong>Python Fundamentals Certification</strong>
+                                    <span>Cisco Networking Academy</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-code text-green"></i>
+                                <div>
+                                    <strong>HTML, CSS & JS Certification</strong>
+                                    <span>Infosys Springboard</span>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-brain text-accent"></i>
+                                <div>
+                                    <strong>Active DSA Learner</strong>
+                                    <span>Regular problem solving on coding platforms</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Profiles -->
+                    <div class="profiles-col" id="profiles">
+                        <h2 class="section-title left-align">My Profiles</h2>
+                        <div class="profile-cards">
+                            <a href="https://www.linkedin.com/in/penki-supriya-02a948324/" target="_blank" class="profile-item linkedin">
+                                <i class="fa-brands fa-linkedin"></i>
+                                <div class="profile-info">
+                                    <span class="profile-type">Professional</span>
+                                    <span class="profile-name">LinkedIn</span>
+                                </div>
+                            </a>
+                            <a href="https://github.com/SupriyaPenki" target="_blank" class="profile-item github">
+                                <i class="fa-brands fa-github"></i>
+                                <div class="profile-info">
+                                    <span class="profile-type">Development</span>
+                                    <span class="profile-name">GitHub</span>
+                                </div>
+                            </a>
+                            <a href="https://www.hackerrank.com/supriyapenki" target="_blank" class="profile-item coding">
+                                <i class="fa-solid fa-terminal"></i>
+                                <div class="profile-info">
+                                    <span class="profile-type">Problem Solving</span>
+                                    <span class="profile-name">HackerRank, LeetCode, CodeChef</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container reveal-up">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Let's talk about everything!</h3>
+                        <p>Feel free to reach out for collaborations, project inquiries, or just to say hi.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="mailto:supriyapenki896@gmail.com">supriyapenki896@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fa-brands fa-linkedin"></i>
+                                <a href="https://www.linkedin.com/in/penki-supriya-02a948324/" target="_blank">LinkedIn Profile</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fa-brands fa-github"></i>
+                                <a href="https://github.com/SupriyaPenki" target="_blank">GitHub Profile</a>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully! (UI Simulation)');">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>Designed & Developed by Penki Supriya 🚀</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Base JS Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
