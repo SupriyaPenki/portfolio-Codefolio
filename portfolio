@@ -1,0 +1,71 @@
+# 🌐 Personal Portfolio Website
+
+A modern, responsive, and interactive personal portfolio website built to showcase my skills, projects, and achievements as an aspiring software developer.
+
+## 🚀 Live Demo
+🔗 https://supriyapenki.github.io/sorting-visualizer *(Update with your portfolio link)*
+
+## 👩‍💻 About Me
+
+Hi, I'm **Penki Supriya**, a Computer Science student with a strong foundation in:
+
+- Java & Data Structures
+- Algorithms & Problem Solving
+- Web Development (HTML, CSS, JavaScript)
+
+I enjoy building clean, user-friendly interfaces and turning ideas into real-world applications.
+## ✨ Features
+
+- 🌙 Dark / Light Mode Toggle
+- 📱 Fully Responsive Design
+- 🎯 Smooth Scroll Navigation
+- ⚡ Scroll Reveal Animations
+- ⌨️ Typing Animation (Hero Section)
+- 📊 Animated Skill Progress Bars
+- 📌 Sticky Navbar
+- 🔝 Scroll to Top Button
+
+## 🛠️ Tech Stack
+
+- **HTML5**
+- **CSS3** (Custom Properties, Flexbox, Grid)
+- **JavaScript (Vanilla JS)**
+
+## 📂 Project Structure
+
+## 📌 Featured Projects
+
+### 🔹 Sorting Algorithm Visualizer
+- Interactive visualization of sorting algorithms
+- Helps understand step-by-step execution
+
+### 🔹 MediQueue
+- Smart patient queue management system
+- Reduces waiting time using real-time tracking
+
+### 🔹 Student Grade Management
+- Java-based application for managing student grades
+- Uses OOP and data structures
+
+
+## 📈 Achievements
+
+- ⭐ 5-Star in Java on HackerRank
+- 🎓 Reliance Foundation Scholar
+- 📜 Certifications in Python, Web Development
+
+
+## 🤖 Note on Development
+
+This project was initially created using AI tools as a base structure.  
+I further worked on understanding, customizing, and improving the design and functionality.
+
+## 📬 Contact
+
+- 📧 Email: supriyapenki896@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/penki-supriya
+- 💻 GitHub: https://github.com/SupriyaPenki
+
+## ⭐ Show Your Support
+
+If you like this project, please ⭐ the repository!
